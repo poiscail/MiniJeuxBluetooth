@@ -106,7 +106,7 @@ class MainActivity : ComponentActivity() {
         afterPerms = null
         if (res.isNotEmpty() && res.values.all { it }) next?.invoke()
         else alert = "Autorise l'accès Bluetooth (« Appareils à proximité ») pour jouer à plusieurs.\n" +
-            "Si la demande ne s'affiche plus : Paramètres › Applications › Mini-Jeux BT › Autorisations."
+            "Si la demande ne s'affiche plus : Paramètres › Applications › Duo › Autorisations."
     }
 
     private val enableLauncher = registerForActivityResult(ActivityResultContracts.StartActivityForResult()) {
@@ -321,7 +321,7 @@ class MainActivity : ComponentActivity() {
             verticalArrangement = Arrangement.Center,
         ) {
             Text("🎮", fontSize = 72.sp)
-            Text("Mini-Jeux", style = MaterialTheme.typography.displayMedium, fontWeight = FontWeight.Black)
+            Text("Duo", style = MaterialTheme.typography.displayMedium, fontWeight = FontWeight.Black)
             Text("Bluetooth · sans Internet", color = MaterialTheme.colorScheme.secondary)
             Spacer(Modifier.height(48.dp))
             BigButton("Héberger une partie", "Ton téléphone attend un adversaire", MaterialTheme.colorScheme.primary, this@MainActivity::host)

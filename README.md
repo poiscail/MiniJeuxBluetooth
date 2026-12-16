@@ -1,4 +1,6 @@
-# Mini-Jeux Bluetooth
+<img src="logo.png" alt="" width="96">
+
+# Duo
 
 Application Android de 21 mini-jeux : à 2 joueurs, téléphone contre téléphone en Bluetooth (sans Internet), ou en solo contre une IA (Facile, Moyen, Difficile).
 
